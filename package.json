@@ -18,13 +18,22 @@
   "overrides": {
     "shell-quote": "^1.11.0",
     "source-map-js": "1.2.2",
+    "js-yaml": "4.3.3",
+    "@isaacs/nonrecursive-glob-match": "1.1.15",
     "minimatch": {
       "brace-expansion": "1.1.21"
     },
     "@typescript-eslint/typescript-estree": {
       "minimatch": {
-        "brace-expansion": "5.0.12"
+        ".": "11.0.33",
+        "brace-expansion": "5.1.6"
       }
+    },
+    "@babel/core": {
+      "semver": "6.3.2"
+    },
+    "@babel/helper-compilation-targets": {
+      "semver": "6.3.2"
     }
   }
 }
